@@ -1,80 +1,4 @@
 ﻿id,created_at,event_name,category,source,session_id,path,properties
-26f29103-6be3-437f-9ad7-df82a6a0dc0d,2026-08-24 00:22:14.636,auth_session_lost,auth,client,208c3574-90b2-4d46-9ac9-ab6622f23cf4,/archive-girls,"{""platform"": ""android"", ""standalone"": false}"
-a3f6c520-c891-4e0e-bc57-7f60ced3c040,2026-08-24 01:19:50.423,auth_session_lost,auth,client,f5bbf2a9-502a-493e-bef0-40c968f2cc9a,/teams,"{""platform"": ""android"", ""standalone"": false}"
-ebc71ed0-27a4-4981-9409-9e9362d388c6,2026-08-24 09:07:02.482,auth_session_lost,auth,client,917248cc-f081-482d-b3e1-ef15c58a53a9,/news-girls,"{""platform"": ""android"", ""standalone"": false}"
-cd731734-56af-45bd-a490-061280964145,2026-08-24 10:46:16.631,auth_session_lost,auth,client,64bbbcd1-4fc3-4235-8a44-ef207c1a6e98,/teams,"{""platform"": ""android"", ""standalone"": false}"
-e7204d63-9c66-4c35-8516-082efa669107,2026-08-24 10:47:41.335,auth_session_lost,auth,client,3af8c5ee-dd66-4018-ae1a-2b056e7747cd,/teams,"{""platform"": ""android"", ""standalone"": false}"
-5ae84b89-f83d-4e62-8066-722381587aff,2026-08-24 15:42:55.613,auth_session_lost,auth,client,121933be-da05-4217-aa84-6d7e6a8ca6d7,/news-girls,"{""platform"": ""android"", ""standalone"": false}"
-98a48b97-cc02-4074-b162-ad13abd3588a,2026-08-24 18:49:11.564,auth_session_lost,auth,client,cc21fd1d-092b-44fb-8c6d-334050dfa3b3,/,"{""platform"": ""android"", ""standalone"": false}"
-295bb2e8-0d64-4303-8ace-8dff4a91fed9,2026-08-24 21:15:42.977,auth_session_lost,auth,client,4e4bd1d7-8c07-479a-9747-7dc044526875,/mvps,"{""platform"": ""android"", ""standalone"": false}"
-a370d09d-729c-43be-883b-ec1b3f923a77,2026-08-24 21:15:50.667,auth_session_lost,auth,client,80db0de3-8a02-4446-bd92-5f5ca27f6386,/mvps,"{""platform"": ""android"", ""standalone"": false}"
-f3a0df11-f39b-46f5-84d9-d2895c765fe9,2026-08-24 22:50:51.635,auth_session_lost,auth,client,547d8ac8-144c-47e4-82a0-6ef129b76ea2,/teams,"{""platform"": ""android"", ""standalone"": false}"
-029033c2-a26d-4619-ba56-475e9f612be0,2026-08-25 08:31:17.117,page_view,browse,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,
-8964e948-9315-43fc-a569-c2b410618b3a,2026-08-25 08:31:17.12,auth_session_lost,auth,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,"{""platform"": ""android"", ""standalone"": false}"
-2d204d42-df27-457b-b653-0597463b6f6b,2026-08-25 08:31:17.12,albums_discover_show,interaction,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,
-95fa4080-e92c-4c96-9ca4-6885d05d9d92,2026-08-25 08:31:19.031,albums_discover_cta,interaction,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,
-57397e06-54ea-462d-bdf6-e7e7e50f2fca,2026-08-25 08:31:30.805,nav_click,browse,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,"{""navTo"": ""/mvps""}"
-d3026361-77d5-47b9-ad7f-0ec68a2287da,2026-08-25 08:31:30.805,page_view,browse,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/mvps,
-ee77daa6-7156-4746-b6bf-a3fc230db99e,2026-08-25 08:31:42.565,page_view,browse,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/,
-7b35f4c5-47f1-4562-968f-0af36d0d2854,2026-08-25 08:31:42.565,nav_click,browse,client,2f7a6756-e621-4fe2-8f10-1af33347542e,/mvps,"{""navTo"": ""/""}"
-b203f615-1015-4747-92c0-ba88756eadfa,2026-08-25 08:35:36.881,page_view,browse,client,672f457b-9034-4c6e-abb4-e0620f871e85,/teams,
-f2431a43-8625-4b07-b4ef-49f3bb2fd1de,2026-08-25 08:35:36.882,albums_discover_show,interaction,client,672f457b-9034-4c6e-abb4-e0620f871e85,/teams,
-727e6809-0cc1-4b4b-995d-a8d3e04c695c,2026-08-25 08:35:36.882,auth_session_lost,auth,client,672f457b-9034-4c6e-abb4-e0620f871e85,/teams,"{""platform"": ""desktop"", ""standalone"": false}"
-426609ea-bb87-4c56-aeae-35a97c2f9a5e,2026-08-25 17:54:44.679,page_view,browse,client,c8348a72-1100-4fc1-9c88-bde4de335fa0,/,
-1906741b-52fd-431f-b986-2c22815f1d4f,2026-08-25 17:54:44.68,auth_session_lost,auth,client,c8348a72-1100-4fc1-9c88-bde4de335fa0,/,"{""platform"": ""android"", ""standalone"": false}"
-90e2d437-c8e1-4ba7-8297-896b4a52c31d,2026-08-26 05:13:20.094,auth_session_lost,auth,client,123b867a-d6c2-4322-8aed-35b339f685c3,/,"{""platform"": ""android"", ""standalone"": false}"
-8c3ca536-3c01-48f6-a375-5ce660927fb9,2026-08-26 13:52:56.932,auth_session_lost,auth,client,da7ffefa-019b-44c3-adb4-59b612eb5812,/teams,"{""platform"": ""android"", ""standalone"": false}"
-0c9e97d7-636f-45e1-8da6-04c3dc078b61,2026-08-27 18:59:48.963,page_view,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin,
-bde8be50-50e7-44d0-bc91-1dc46dd57f90,2026-08-27 18:59:48.965,auth_session_lost,auth,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin,"{""platform"": ""ios"", ""standalone"": false}"
-e5ee0432-1a49-4487-b3b4-91de0b25eb65,2026-08-27 18:59:48.965,albums_discover_show,interaction,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin/login,
-034b89ad-9faa-4659-a93e-cac4102dcce7,2026-08-27 18:59:48.965,page_view,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin/login,
-b83355ec-55f4-4f5c-8793-74529fc3bc29,2026-08-27 18:59:56.213,nav_click,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin/login,"{""navTo"": ""https://www.dropbox.com/scl/fo/ik6h4ns21d5ku05xecrg4/AKcHoyI4D7G8IchCNlI5BNQ?rlkey=e7i8sakzd5akwptjuxdnt1wau&st=v32ykez6&dl=0""}"
-80de4054-e5f7-418e-b5ba-69168a28951c,2026-08-27 18:59:56.213,albums_discover_cta,interaction,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin/login,
-95d88986-c712-44d4-a1d3-190f7d399eda,2026-08-27 19:02:02.076,nav_click,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/admin/login,"{""navTo"": ""/teams""}"
-2178a51a-275f-4063-9559-d87f738ee7f5,2026-08-27 19:02:02.077,page_view,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,
-25b4833d-3996-48d6-b8cb-97b7e4b09575,2026-08-27 19:02:13.574,share_click,interaction,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""kind"": ""team""}"
-8d91e50f-77dd-41f6-b027-dcdbe5086624,2026-08-27 19:02:16.695,team_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""teamId"": 1, ""division"": ""boys"", ""expanded"": true}"
-8085cf17-b53b-4868-b876-3b051cfe984f,2026-08-27 19:02:19.584,team_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""teamId"": 2, ""division"": ""boys"", ""expanded"": true}"
-00aa23b6-b520-4ad2-99f6-578feea8ad62,2026-08-27 19:02:20.755,team_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""teamId"": 1, ""division"": ""boys"", ""expanded"": true}"
-e87022ae-34b0-4023-a8aa-7958fbba7963,2026-08-27 19:02:49.941,team_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""teamId"": 8, ""division"": ""boys"", ""expanded"": true}"
-24c7350c-30bf-4098-8c03-ecf3b8f34e85,2026-08-27 19:02:52.401,team_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""teamId"": 7, ""division"": ""boys"", ""expanded"": true}"
-4b9b28a5-e78c-4b62-99be-f82f3f2c2a66,2026-08-27 19:02:57.293,nav_click,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/teams,"{""navTo"": ""/schedule""}"
-5cf2ac53-b610-4b0a-84e8-ab6f8f88fa04,2026-08-27 19:02:57.294,page_view,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/schedule,
-b17474ae-2166-42f1-a24e-e2ecc7d21507,2026-08-27 19:03:02.359,match_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/schedule,"{""matchId"": 2002, ""surface"": ""schedule""}"
-7726c5b2-4a53-4bde-96dd-729093c29e84,2026-08-27 19:03:27.862,match_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/schedule,"{""matchId"": 2001, ""surface"": ""schedule""}"
-e8c77001-84d9-4352-9dd0-27f99ecac7ff,2026-08-27 19:04:18.262,match_expand,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/schedule,"{""matchId"": 112, ""surface"": ""schedule""}"
-895088f9-78d2-4494-8559-552faf1d7acf,2026-08-27 19:04:22.405,nav_click,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/schedule,"{""navTo"": ""/stats""}"
-fd25170c-1356-4385-8765-60733fd9220a,2026-08-27 19:04:22.406,page_view,browse,client,71051184-9fe4-4ffe-b14f-83a0921b92ef,/stats,
-b4cbd66c-286c-41e8-9f4a-dcead1d213af,2026-08-28 14:07:57.531,auth_session_lost,auth,client,d969b4d9-8ba2-443d-bacf-0c2a0251363e,/schedule,"{""platform"": ""android"", ""standalone"": false}"
-5113302e-c08a-4770-ae3a-f81e4524e928,2026-08-28 14:07:58.648,auth_session_lost,auth,client,d969b4d9-8ba2-443d-bacf-0c2a0251363e,/stats,"{""platform"": ""android"", ""standalone"": false}"
-c1d3ca55-213a-4e09-8035-996da66ddcba,2026-08-29 17:49:33.708,auth_session_lost,auth,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,"{""platform"": ""ios"", ""standalone"": false}"
-af5dacc0-4900-49a3-913a-897a3b823c83,2026-08-29 17:49:35.635,page_view,browse,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,
-7d057b24-9a06-48b7-b640-43d55084fca3,2026-08-29 17:49:37.391,donation_popup_dismiss,interaction,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,
-1cfd5cdd-e960-43f1-b4a8-bab4cb810adf,2026-08-29 17:49:37.391,stats_discover_show,interaction,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,
-49979c28-94c2-43f5-9a55-fffdc5ce54f0,2026-08-29 17:49:38.449,stats_discover_dismiss,interaction,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,
-65766d25-e577-42db-a850-4e663212f739,2026-08-29 17:49:44.179,nav_click,browse,client,bf1ba021-6567-488f-937a-d3b0fbe5c1fc,/teams,"{""navTo"": ""https://photos.app.goo.gl/iyK2K7cpWG2dKGTk8""}"
-bbe0e8c3-4c90-42cb-8267-4ee5d1a217bd,2026-08-29 19:28:37.225,auth_session_lost,auth,client,4b36ff4b-fd98-4282-8e85-dd9774097f47,/,"{""platform"": ""android"", ""standalone"": false}"
-563ade00-cd02-4e4a-9072-776ee0210270,2026-08-29 20:00:12.345,auth_session_lost,auth,client,ed2f42fc-e3c4-4ecf-ae4a-b1b1e8c0c4cc,/teams,"{""platform"": ""android"", ""standalone"": false}"
-83b42c98-b03d-486d-ac56-43c6839df7ad,2026-08-30 12:04:12.464,auth_session_lost,auth,client,1b72de08-faee-4b5f-b9cd-5ac80c782207,/teams,"{""platform"": ""android"", ""standalone"": false}"
-09fa3855-c0ca-457c-8ab4-36918f7bfc8a,2026-08-31 20:54:02.63,auth_session_lost,auth,client,7aff5b9e-73f2-4653-a2c2-29d0e3bca352,/,"{""platform"": ""android"", ""standalone"": false}"
-0a9d5207-d34a-47e7-ab5d-ff9ed527e39d,2026-08-31 22:51:59.518,auth_session_lost,auth,client,4638e910-9785-4303-8c05-1889f8c4fd18,/,"{""platform"": ""android"", ""standalone"": false}"
-2bd64acf-e7c0-4542-9a01-52e94b2b5401,2026-09-01 13:24:17.571,page_view,browse,client,267b03d8-255e-4aa0-8841-2d8db2fa894e,/world-cup,
-f666e199-6fca-49a4-a536-8fd6d3b0b400,2026-09-01 13:24:17.571,page_view,browse,client,267b03d8-255e-4aa0-8841-2d8db2fa894e,/,
-b60781e6-3a75-4c19-9c34-9d251da76dfc,2026-09-01 13:24:17.572,auth_session_lost,auth,client,267b03d8-255e-4aa0-8841-2d8db2fa894e,/world-cup,"{""platform"": ""android"", ""standalone"": false}"
-b870cfe0-282e-4e41-916c-4105c8a73858,2026-09-01 17:54:19.278,auth_session_lost,auth,client,7b667f82-70d4-40f7-9191-e10565ff700d,/teams,"{""platform"": ""desktop"", ""standalone"": false}"
-250287b8-7289-431c-8a4f-eab1936e7466,2026-09-01 21:53:26.683,auth_session_lost,auth,client,c5c0f7de-2e64-4ea4-8805-26e41f10bf0d,/teams,"{""platform"": ""android"", ""standalone"": false}"
-bf765e4d-213d-483d-aea6-81f53117a094,2026-09-01 21:59:33.591,auth_session_lost,auth,client,f0887cc5-89b7-4e43-a708-4e1e41c01328,/teams,"{""platform"": ""android"", ""standalone"": false}"
-9f9c2171-a36c-4407-a59c-0e8d6266ecc5,2026-09-02 06:10:29.349,albums_discover_show,interaction,client,5189ebe7-c835-4681-b37c-d8d4a17ddc8e,/stats,
-f66ed213-5e25-4f85-b102-5f694a8746a1,2026-09-02 06:10:29.349,page_view,browse,client,5189ebe7-c835-4681-b37c-d8d4a17ddc8e,/stats,
-df15b0ef-cba9-4d2d-9dd6-76ededc64890,2026-09-02 06:10:29.35,auth_session_lost,auth,client,5189ebe7-c835-4681-b37c-d8d4a17ddc8e,/stats,"{""platform"": ""ios"", ""standalone"": false}"
-39dbb42c-f394-48c9-8cf2-f7ec812f374e,2026-09-02 11:19:11.575,auth_session_lost,auth,client,a2d62bec-9715-463e-94d1-2621f95e4723,/teams,"{""platform"": ""desktop"", ""standalone"": false}"
-ee231ec7-0a85-4ef1-984a-a382f17f61dc,2026-09-02 14:59:07.329,auth_session_lost,auth,client,8697afc6-2fad-4375-8a0b-0276c6096a27,/teams,"{""platform"": ""android"", ""standalone"": false}"
-b390c5be-09a1-41f8-b791-361bf71c348c,2026-09-02 16:34:27.947,page_view,browse,client,45b900c4-c8a4-4366-b3d6-d39d362a8fa6,/teams,
-25639f64-0211-4604-b694-d1a14b75b5b7,2026-09-02 16:34:27.948,albums_discover_show,interaction,client,45b900c4-c8a4-4366-b3d6-d39d362a8fa6,/teams,
-bd346293-7ae8-492f-be4a-42b6825181e5,2026-09-02 16:34:27.948,auth_session_lost,auth,client,45b900c4-c8a4-4366-b3d6-d39d362a8fa6,/teams,"{""platform"": ""ios"", ""standalone"": false}"
-d7a7e628-df34-43ed-9525-78dafc0d5418,2026-09-02 16:34:29.966,albums_discover_cta,interaction,client,45b900c4-c8a4-4366-b3d6-d39d362a8fa6,/teams,
-9ca4ffe8-1738-4211-8156-7efd4cd42c9c,2026-09-02 16:34:31.01,nav_click,browse,client,45b900c4-c8a4-4366-b3d6-d39d362a8fa6,/teams,"{""navTo"": ""https://forms.gle/YNVWz5JUF4BrvRyd7""}"
-a8af5178-c93c-4635-88d7-0c10e7e2208f,2026-09-03 01:11:00.181,auth_session_lost,auth,client,55edb176-3944-4995-be31-86a06ba0c5cb,/teams,"{""platform"": ""android"", ""standalone"": false}"
 239cb58b-841b-4961-ba4c-953e828ba116,2026-09-03 06:41:57.986,auth_session_lost,auth,client,913299c8-cf9e-4423-914f-71c06a0386aa,/teams,"{""platform"": ""android"", ""standalone"": false}"
 3c7d292b-c26c-47fa-8f62-61f53c100df7,2026-09-03 11:27:29.903,auth_session_lost,auth,client,ee5c3705-762d-440d-ac80-ea92a395faf7,/teams,"{""platform"": ""android"", ""standalone"": false}"
 79ba94ca-112a-48db-a376-9a7ff0e81aa7,2026-09-03 11:35:20.569,page_view,browse,client,cf1639fc-4672-4682-bd44-bff266c54fb6,/,
@@ -329,3 +253,5 @@ af153ad2-798a-465e-9b48-dc680afb1110,2026-11-16 12:08:52.381,auth_session_lost,a
 54ae6c94-754e-4b0d-abda-65b6365e4885,2026-11-19 11:54:34.949,auth_session_lost,auth,client,c90c7083-9d4c-4912-ac38-db69103d81de,/,"{""platform"": ""android"", ""standalone"": false}"
 6a5c3f9b-ba65-4f0b-98ec-12f149006f91,2026-11-21 21:29:25.356,auth_session_lost,auth,client,422a2448-dbb5-46a4-b8be-e2cbcfc0ca1f,/,"{""platform"": ""android"", ""standalone"": false}"
 c4940181-ff9e-435b-8079-422b5e391029,2026-11-21 21:29:25.423,auth_session_lost,auth,client,1b9b69b3-e729-4007-a131-0f33bc16d2b3,/,"{""platform"": ""desktop"", ""standalone"": false}"
+9834cb01-87f5-4f83-8414-076287f7c9e6,2026-12-02 03:38:50.53,auth_session_lost,auth,client,2f391c17-9a2f-470b-bb71-b48123ac49a6,/,"{""platform"": ""desktop"", ""standalone"": false}"
+2e80e537-599b-4b7e-a948-202443474821,2026-12-02 03:38:51.115,auth_session_lost,auth,client,0f68bfbb-eb88-4346-87d2-6092d98bd191,/,"{""platform"": ""android"", ""standalone"": false}"
