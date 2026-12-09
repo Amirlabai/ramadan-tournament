@@ -1,6 +1,4 @@
 ﻿id,created_at,event_name,category,source,session_id,path,properties
-b04ec0ee-8b01-43f3-9baf-f11e0c5b482e,2026-09-08 12:43:46.462,albums_discover_show,interaction,client,4297dbc5-3323-47f9-a9c8-308cca4a29e7,/stats,
-d962ef29-73c8-4a09-81d8-a7e50671452b,2026-09-08 12:43:46.462,page_view,browse,client,4297dbc5-3323-47f9-a9c8-308cca4a29e7,/stats,
 6577ef38-3317-4743-98e0-f18bbc2e0fcc,2026-09-10 03:49:49.384,auth_session_lost,auth,client,c193a9f8-ac10-43b4-9b6c-85ae984f8034,/,"{""platform"": ""desktop"", ""standalone"": false}"
 5ac13b86-dd4a-4f17-90f4-ba5370427fab,2026-09-10 03:50:12.211,auth_session_lost,auth,client,1ae15d94-8791-4708-b4ae-093dffde7123,/,"{""platform"": ""desktop"", ""standalone"": false}"
 f66ed7d4-2dfd-48b5-b3bc-5e3ee9993d00,2026-09-10 07:27:08.937,page_view,browse,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,
@@ -240,3 +238,5 @@ d9c1a0bf-5a4c-49c0-bfac-57828c23f115,2026-12-06 13:30:31.147,albums_discover_cta
 bf5f979f-23b4-463b-8c7b-47c71288334f,2026-12-06 13:31:45.485,albums_discover_show,interaction,client,9b0eb59d-0cd9-43c2-9a7a-d9cf0217d756,/schedule,
 542394ff-1499-4ba5-bd27-0d28578afb32,2026-12-06 13:31:45.485,page_view,browse,client,9b0eb59d-0cd9-43c2-9a7a-d9cf0217d756,/schedule,
 b725fa63-769d-420b-8eb0-c4575101f28d,2026-12-06 13:31:52.755,albums_discover_cta,interaction,client,9b0eb59d-0cd9-43c2-9a7a-d9cf0217d756,/schedule,
+4ae953f3-8697-4fc6-b582-6b455a387ea8,2026-12-08 19:16:45.653,page_view,browse,client,d1a2a684-ab58-45f3-869c-fe9c3177b792,/login,
+90c7fada-f6a7-446c-a01c-6fa15a2ca220,2026-12-08 19:16:45.672,auth_session_lost,auth,client,d1a2a684-ab58-45f3-869c-fe9c3177b792,/login,"{""platform"": ""desktop"", ""standalone"": false}"
