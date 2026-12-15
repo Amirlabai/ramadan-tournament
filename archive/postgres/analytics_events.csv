@@ -1,18 +1,4 @@
 ﻿id,created_at,event_name,category,source,session_id,path,properties
-6577ef38-3317-4743-98e0-f18bbc2e0fcc,2026-09-10 03:49:49.384,auth_session_lost,auth,client,c193a9f8-ac10-43b4-9b6c-85ae984f8034,/,"{""platform"": ""desktop"", ""standalone"": false}"
-5ac13b86-dd4a-4f17-90f4-ba5370427fab,2026-09-10 03:50:12.211,auth_session_lost,auth,client,1ae15d94-8791-4708-b4ae-093dffde7123,/,"{""platform"": ""desktop"", ""standalone"": false}"
-f66ed7d4-2dfd-48b5-b3bc-5e3ee9993d00,2026-09-10 07:27:08.937,page_view,browse,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,
-4652969f-d98a-404b-81d3-404e64355fd7,2026-09-10 07:27:08.941,auth_session_lost,auth,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,"{""platform"": ""android"", ""standalone"": false}"
-cfe1763b-4cc9-4c11-8706-2e6bf92e7634,2026-09-10 07:27:08.941,albums_discover_show,interaction,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,
-ab127a3b-564e-4ae9-b35b-7d01fdd7beca,2026-09-10 07:27:10.533,albums_discover_cta,interaction,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,
-d813b2fe-86b5-42ea-9d9c-e907bc730f27,2026-09-10 07:27:16.915,match_expand,browse,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,"{""matchId"": 2002, ""surface"": ""schedule""}"
-03421329-4b67-45c2-b2e8-156b1f4b6c1a,2026-09-10 07:27:35.079,match_expand,browse,client,894e7741-7aaa-47ae-8d97-2991f06637f6,/schedule,"{""matchId"": 2001, ""surface"": ""schedule""}"
-1b8c4785-3ce6-456d-8929-f4cdfb78ae10,2026-09-11 07:36:04.934,page_view,browse,client,d1a7fa43-babd-421c-8d8d-6cccf735ae71,/stats,
-246df4e8-7c32-4448-85a0-ca45d46a757b,2026-09-11 07:36:04.934,auth_session_lost,auth,client,d1a7fa43-babd-421c-8d8d-6cccf735ae71,/stats,"{""platform"": ""ios"", ""standalone"": false}"
-1da8c1d6-f845-47d3-adc4-2319f9e0ccf9,2026-09-11 11:49:24.261,auth_session_lost,auth,client,5514fe0b-889f-4121-a39c-19b5478c070e,/schedule,"{""platform"": ""ios"", ""standalone"": false}"
-4075c778-d3fd-44f1-96d6-e6ceaf66f2bf,2026-09-12 07:27:50.672,auth_session_lost,auth,client,cf6ac603-bdcb-484e-907f-0709d6358147,/teams,"{""platform"": ""android"", ""standalone"": false}"
-b3026d60-bb50-488d-815a-0bd4da3bc19b,2026-09-13 15:43:41.209,auth_session_lost,auth,client,94ef815f-f3d5-4348-ad35-19b43b0d8535,/,"{""platform"": ""desktop"", ""standalone"": false}"
-7120f9e1-517f-48fb-a349-7c9cfefeb130,2026-09-13 15:44:18.247,auth_session_lost,auth,client,c62c1815-72e2-4f7b-9f47-49aa189dea1c,/,"{""platform"": ""desktop"", ""standalone"": false}"
 c33ee5a2-2036-4282-9d2f-aeada76be94b,2026-09-18 03:21:09.008,auth_session_lost,auth,client,b93ead87-354a-4397-b129-aaa8da64cde8,/,"{""platform"": ""desktop"", ""standalone"": false}"
 8acc8c55-ed71-4a3b-8ac5-7a23f2c1587b,2026-09-18 03:21:22.884,auth_session_lost,auth,client,6d99a8ce-18a3-4191-974b-89c8a90440a4,/,"{""platform"": ""desktop"", ""standalone"": false}"
 ac232ae3-a8f6-49b5-a8ab-5376096370a1,2026-09-18 08:32:16.068,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/schedule,"{""navTo"": ""/teams""}"
@@ -240,3 +226,22 @@ bf5f979f-23b4-463b-8c7b-47c71288334f,2026-12-06 13:31:45.485,albums_discover_sho
 b725fa63-769d-420b-8eb0-c4575101f28d,2026-12-06 13:31:52.755,albums_discover_cta,interaction,client,9b0eb59d-0cd9-43c2-9a7a-d9cf0217d756,/schedule,
 4ae953f3-8697-4fc6-b582-6b455a387ea8,2026-12-08 19:16:45.653,page_view,browse,client,d1a2a684-ab58-45f3-869c-fe9c3177b792,/login,
 90c7fada-f6a7-446c-a01c-6fa15a2ca220,2026-12-08 19:16:45.672,auth_session_lost,auth,client,d1a2a684-ab58-45f3-869c-fe9c3177b792,/login,"{""platform"": ""desktop"", ""standalone"": false}"
+2cef21e3-8784-4108-89d9-98d2157ca21d,2026-12-14 19:53:59.946,auth_session_lost,auth,client,0831457e-020b-4ff8-b2fc-7f1f7aa8bc13,/schedule,"{""platform"": ""desktop"", ""standalone"": false}"
+3658158e-b5a0-466a-bc66-a3de1f5bf71f,2026-12-14 19:54:57.618,auth_session_lost,auth,client,28d43ce0-db59-4bba-8a11-df92f8ac4160,/archive,"{""platform"": ""desktop"", ""standalone"": false}"
+5a55a9bd-c387-4cda-8a99-e851e39b9e29,2026-12-15 06:43:56.47,auth_session_lost,auth,client,2ed65568-238b-4fc5-8a87-9ce1a4f86b09,/accessibility,"{""platform"": ""desktop"", ""standalone"": false}"
+b0292124-ed67-4260-a414-844455a3a7f7,2026-12-15 06:44:20.538,auth_session_lost,auth,client,f4486d7d-eaca-4d5a-bf1e-55b82ea6a47f,/mvps,"{""platform"": ""desktop"", ""standalone"": false}"
+ce29a13e-1e32-4e72-82f5-c12851f84780,2026-12-15 06:44:41.681,auth_session_lost,auth,client,d6b5b480-fe2e-4869-ae41-3f25ee163d36,/about,"{""platform"": ""desktop"", ""standalone"": false}"
+c9eaf253-a279-44b4-81bd-6ba8f8fa4d7f,2026-12-15 06:45:04.066,auth_session_lost,auth,client,fa695fe1-c2b1-4b5e-b448-c995a984f1ec,/schedule,"{""platform"": ""desktop"", ""standalone"": false}"
+0558e794-b0cf-4594-801c-2976cc6c8740,2026-12-15 06:45:45.409,auth_session_lost,auth,client,c91f6d0a-2acf-45dd-807e-315aba238b13,/archive,"{""platform"": ""desktop"", ""standalone"": false}"
+5def0f19-af9a-4efe-9b63-6a2dfd7cf313,2026-12-15 06:45:49.855,auth_session_lost,auth,client,8c57be83-e2e6-4fda-881d-11030ad261e2,/stats,"{""platform"": ""desktop"", ""standalone"": false}"
+861ac508-bdbd-43de-9372-effcbab1223c,2026-12-15 06:46:03.779,auth_session_lost,auth,client,717b1288-5c7c-47d6-adcd-915bd3fa992b,/rules,"{""platform"": ""desktop"", ""standalone"": false}"
+4b912191-48a2-43b1-a928-0b4f8b059a4e,2026-12-15 06:46:21.978,auth_session_lost,auth,client,7afc994a-3db9-48ce-a8f3-2f18231f9c8c,/privacy,"{""platform"": ""desktop"", ""standalone"": false}"
+aa3270b1-8de0-4be4-98e2-196f57daec55,2026-12-15 06:46:37.812,auth_session_lost,auth,client,cfd0ebea-a5da-431d-b404-4fa69bf87d74,/teams,"{""platform"": ""desktop"", ""standalone"": false}"
+f52063fa-aec5-4142-98b2-0d853f5ebbef,2026-12-15 06:47:07.763,auth_session_lost,auth,client,98ef3858-831a-42b0-b4db-5d1c8ff9423f,/terms,"{""platform"": ""desktop"", ""standalone"": false}"
+640aebb0-32e6-4145-a5be-d24b348d7f04,2026-12-15 06:47:11.652,auth_session_lost,auth,client,75bd7887-afd9-4658-9189-bb677a44bfb4,/news-girls,"{""platform"": ""desktop"", ""standalone"": false}"
+b4ca6fb2-b150-4d92-9d7a-56ecfdb2ba55,2026-12-15 06:48:17.13,auth_session_lost,auth,client,237bc714-2eac-48c6-9685-b01f61c72673,/teams-girls,"{""platform"": ""desktop"", ""standalone"": false}"
+3f9fbfd8-26c0-45f3-bc48-db23c6fb0780,2026-12-15 06:48:42.306,auth_session_lost,auth,client,0ab10638-fd5c-424f-b051-08e66c36a947,/world-cup/teams,"{""platform"": ""desktop"", ""standalone"": false}"
+ab498ed8-e149-453c-abab-f4cd96a5e85a,2026-12-15 06:48:47.232,auth_session_lost,auth,client,2066a631-da74-4ccb-922a-337422229432,/girls,"{""platform"": ""desktop"", ""standalone"": false}"
+5faf5285-0b97-4952-b70f-ac87fe7998c5,2026-12-15 06:49:00.799,auth_session_lost,auth,client,a1998e1d-f290-4e2d-ab79-b5a8ad40b8fd,/world-cup/stats,"{""platform"": ""desktop"", ""standalone"": false}"
+fbef4d4e-082e-408a-9384-f31a789e7dac,2026-12-15 06:49:07.751,auth_session_lost,auth,client,a7d337b5-10bb-4211-bef9-334060a7132b,/world-cup,"{""platform"": ""desktop"", ""standalone"": false}"
+267180e3-8027-47aa-9837-44627dcb3e18,2026-12-15 06:49:25.245,auth_session_lost,auth,client,49a82602-65e5-4f6e-abc7-a5bdce7d56c8,/404,"{""platform"": ""desktop"", ""standalone"": false}"
