@@ -1,41 +1,4 @@
 ﻿id,created_at,event_name,category,source,session_id,path,properties
-c33ee5a2-2036-4282-9d2f-aeada76be94b,2026-09-18 03:21:09.008,auth_session_lost,auth,client,b93ead87-354a-4397-b129-aaa8da64cde8,/,"{""platform"": ""desktop"", ""standalone"": false}"
-8acc8c55-ed71-4a3b-8ac5-7a23f2c1587b,2026-09-18 03:21:22.884,auth_session_lost,auth,client,6d99a8ce-18a3-4191-974b-89c8a90440a4,/,"{""platform"": ""desktop"", ""standalone"": false}"
-ac232ae3-a8f6-49b5-a8ab-5376096370a1,2026-09-18 08:32:16.068,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/schedule,"{""navTo"": ""/teams""}"
-44570691-ee26-400e-a2f6-b7867ff0e350,2026-09-18 08:32:16.069,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,
-8f4fd669-6330-4206-be51-39df18cb09b5,2026-09-18 08:32:16.472,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/,
-d815343f-6909-4f60-870c-85082483338b,2026-09-18 08:32:16.574,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/archive,"{""navTo"": ""/login""}"
-6054e673-b8e5-4e27-a2ae-731365bdd01b,2026-09-18 08:32:16.574,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/stats,"{""navTo"": ""/archive""}"
-de22323d-f3d1-43d2-933f-622619e39d2d,2026-09-18 08:32:16.574,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/stats,
-458f1029-918d-4911-bb96-650fc256cd52,2026-09-18 08:32:16.574,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/login,"{""navTo"": ""/stats""}"
-15bea9a8-4c46-4607-95f0-2bb4e7ad1c4d,2026-09-18 08:32:16.574,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/archive,
-d28d8e0c-1ac9-4f57-8aae-2e7f79b4bb64,2026-09-18 08:32:16.574,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/login,
-b7306569-07e0-4faa-b9ed-b35881e985d7,2026-09-18 08:32:16.578,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,
-7e1bcf19-05b2-4e63-9456-3626026e4214,2026-09-18 08:32:16.578,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/stats,
-e7ea21e2-429b-4576-b56a-7a5d5b8eccd0,2026-09-18 08:32:16.578,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/,"{""navTo"": ""/teams""}"
-2688e53e-92be-44a9-9916-4a25db5a060d,2026-09-18 08:32:16.579,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/schedule,
-41cdac38-a4cc-4967-b460-0f2ff2e5b305,2026-09-18 08:32:16.579,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,"{""navTo"": ""/schedule""}"
-337c92dd-01fa-4082-b621-380b43aeb5ca,2026-09-18 08:32:16.579,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/schedule,"{""navTo"": ""/stats""}"
-90da726e-7af0-4bf7-952f-a9946f3653e5,2026-09-18 08:32:16.675,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/,
-c7527fec-6505-4d91-a35b-1a848f6d8499,2026-09-18 08:32:16.675,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,"{""navTo"": ""/""}"
-ad265671-596c-4866-8d52-e012ed6c00dd,2026-09-18 08:32:16.769,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,
-5aec5ba5-4227-49b7-b040-8d1c8dffbb07,2026-09-18 08:32:16.77,stats_discover_show,interaction,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,
-199e4d35-abd4-4368-947f-f25070e56c71,2026-09-18 08:32:16.974,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,"{""navTo"": ""/teams""}"
-bb3fed6b-9310-4c53-a9c8-b899c174f2dd,2026-09-18 08:32:16.974,stats_discover_dismiss,interaction,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/teams,
-60b2ac61-030f-4217-9baa-d64cb54ae110,2026-09-18 08:32:17.57,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/stats,"{""navTo"": ""/login""}"
-211850e0-6b7e-47c0-b1f4-4c41d58beeee,2026-09-18 08:32:17.667,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/login,"{""navTo"": ""/archive""}"
-0ea8e3dd-788e-4fe3-ad5a-6b569dc62f65,2026-09-18 08:32:17.667,nav_click,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/archive,"{""navTo"": ""/schedule""}"
-783b6d53-21c8-49a9-8bd6-ca3dda4c44f3,2026-09-18 08:32:17.667,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/schedule,
-1a1ee509-06c5-4511-8b5a-b836876d8b42,2026-09-18 08:32:17.667,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/login,
-26e236c2-a002-41e9-833e-eaf62468bb6b,2026-09-18 08:32:17.667,page_view,browse,client,d6f5516d-0a9a-40df-a27e-8d3bcc9029bc,/archive,
-a46b2d1f-c9b4-4360-b5d7-e3dfe20fe0bd,2026-09-19 14:02:41.512,auth_session_lost,auth,client,3919aa40-4964-4c76-b7a6-0fcfe430033d,/,"{""platform"": ""android"", ""standalone"": false}"
-64305065-d8d1-4e94-8b6c-425740f7539e,2026-09-19 14:32:54.958,auth_session_lost,auth,client,52583d96-317f-4afb-bdab-d9722eff88bd,/,"{""platform"": ""desktop"", ""standalone"": false}"
-e174fd73-4070-4f1a-97c8-7f6062c7c2e5,2026-09-19 14:36:09.055,auth_session_lost,auth,client,9d841451-afe6-4cea-8dcf-2d207e6e93c7,/,"{""platform"": ""desktop"", ""standalone"": false}"
-29268119-a0a3-4a73-b5b7-4042addb7145,2026-09-20 19:23:16.331,page_view,browse,client,1a338763-9c25-48e9-8569-c69428d25bf7,/teams,
-957d2f35-4739-4d8c-ba84-ac167fd1220c,2026-09-20 19:23:16.342,albums_discover_show,interaction,client,1a338763-9c25-48e9-8569-c69428d25bf7,/teams,
-e9621f65-6828-4a46-aa57-5df764e3ce29,2026-09-20 19:23:16.343,auth_session_lost,auth,client,1a338763-9c25-48e9-8569-c69428d25bf7,/teams,"{""platform"": ""desktop"", ""standalone"": false}"
-335262bb-f1f8-4668-a42d-07073d18363f,2026-09-21 13:02:56.275,auth_session_lost,auth,client,4bcc9cd8-1a3e-4d84-a698-b06064947659,/,"{""platform"": ""android"", ""standalone"": false}"
-30b81336-ad62-4123-865e-f59f49f8ea96,2026-09-21 13:02:56.363,auth_session_lost,auth,client,712be502-7495-48be-8098-75a07f31a18b,/,"{""platform"": ""desktop"", ""standalone"": false}"
 db4aa0b0-d957-4da7-81ef-2ad5641a040e,2026-09-21 19:30:06.706,auth_session_lost,auth,client,19483389-41d2-4fb3-b2f3-d7e0f19d6518,/,"{""platform"": ""android"", ""standalone"": false}"
 a7664fd2-dfbb-43e4-a225-e6753654d464,2026-09-22 22:46:20.839,auth_session_lost,auth,client,a314cdac-af50-4690-9918-cc2181af15ed,/,"{""platform"": ""desktop"", ""standalone"": false}"
 e9fde1ea-8102-4324-b418-ff454e5bee11,2026-09-22 22:51:10.362,auth_session_lost,auth,client,19ccbee2-be3a-4a82-855e-7568dd56cb40,/,"{""platform"": ""desktop"", ""standalone"": false}"
@@ -245,3 +208,16 @@ ab498ed8-e149-453c-abab-f4cd96a5e85a,2026-12-15 06:48:47.232,auth_session_lost,a
 5faf5285-0b97-4952-b70f-ac87fe7998c5,2026-12-15 06:49:00.799,auth_session_lost,auth,client,a1998e1d-f290-4e2d-ab79-b5a8ad40b8fd,/world-cup/stats,"{""platform"": ""desktop"", ""standalone"": false}"
 fbef4d4e-082e-408a-9384-f31a789e7dac,2026-12-15 06:49:07.751,auth_session_lost,auth,client,a7d337b5-10bb-4211-bef9-334060a7132b,/world-cup,"{""platform"": ""desktop"", ""standalone"": false}"
 267180e3-8027-47aa-9837-44627dcb3e18,2026-12-15 06:49:25.245,auth_session_lost,auth,client,49a82602-65e5-4f6e-abc7-a5bdce7d56c8,/404,"{""platform"": ""desktop"", ""standalone"": false}"
+cf2f45d5-155d-46a5-af7a-c64f7d9b8eae,2026-12-20 13:14:49.205,auth_session_lost,auth,client,1d3c52e7-5479-4a31-930a-b2a6ed6fd166,/,"{""platform"": ""ios"", ""standalone"": false}"
+cbf2ab01-8080-43ad-99b8-8e9d6e228eb3,2026-12-20 13:14:49.206,auth_session_lost,auth,client,3d5681a3-211a-4c43-9ad5-64f8318d26cd,/schedule,"{""platform"": ""ios"", ""standalone"": false}"
+f1c0de69-ec5b-4cb4-995e-88354d62020e,2026-12-20 13:14:49.268,auth_session_lost,auth,client,88d8bd06-9a10-4908-af0c-3260fde058cf,/,"{""platform"": ""ios"", ""standalone"": false}"
+b332b450-adc2-4c04-8a5d-7d65075c6567,2026-12-20 13:14:49.3,auth_session_lost,auth,client,7dd984f3-9668-4da1-aeda-d7b447f2e6dd,/schedule,"{""platform"": ""ios"", ""standalone"": false}"
+15312918-4075-486e-ba5a-078497bf1d9a,2026-12-20 13:14:56.025,page_view,browse,client,3d5681a3-211a-4c43-9ad5-64f8318d26cd,/schedule,
+1211cf63-b7de-4859-a462-c400dcaa9d4d,2026-12-20 13:14:56.026,albums_discover_show,interaction,client,3d5681a3-211a-4c43-9ad5-64f8318d26cd,/schedule,
+95e1e75f-63c2-4f32-8de4-594a300b4193,2026-12-20 13:14:56.488,page_view,browse,client,1d3c52e7-5479-4a31-930a-b2a6ed6fd166,/,
+db55ecf9-189f-4927-a58c-efc727053ff1,2026-12-20 13:14:56.488,albums_discover_show,interaction,client,1d3c52e7-5479-4a31-930a-b2a6ed6fd166,/,
+7583e85d-1ad7-4365-8db8-feaa4400e575,2026-12-20 13:14:56.807,page_view,browse,client,88d8bd06-9a10-4908-af0c-3260fde058cf,/,
+fa437b06-6ec9-4390-8814-abd363572aa6,2026-12-20 13:14:56.808,albums_discover_show,interaction,client,88d8bd06-9a10-4908-af0c-3260fde058cf,/,
+32d41323-7e17-495a-a70f-d8e6d1a790e7,2026-12-20 13:15:01.046,albums_discover_show,interaction,client,7dd984f3-9668-4da1-aeda-d7b447f2e6dd,/schedule,
+7051bd66-44e8-4c41-a38e-952267b670ed,2026-12-20 13:15:01.046,page_view,browse,client,7dd984f3-9668-4da1-aeda-d7b447f2e6dd,/schedule,
+5cd4571e-acda-46ec-9fff-0b6c56ea02cc,2026-12-20 13:15:05.25,albums_discover_cta,interaction,client,88d8bd06-9a10-4908-af0c-3260fde058cf,/,
