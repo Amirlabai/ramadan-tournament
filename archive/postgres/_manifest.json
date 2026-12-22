@@ -1,9 +1,7 @@
 {
-  "exported_at": "2026-12-21T11:56:24+02:00",
+  "exported_at": "2026-12-22T11:43:55+02:00",
   "timezone": "Asia/Jerusalem",
-  "changed_files": [
-    "analytics_events.csv"
-  ],
+  "changed_files": [],
   "tables": {
     "seasons": {
       "rows": 1,
