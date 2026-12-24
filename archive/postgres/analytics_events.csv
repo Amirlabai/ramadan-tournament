@@ -219,3 +219,24 @@ fa437b06-6ec9-4390-8814-abd363572aa6,2026-12-20 13:14:56.808,albums_discover_sho
 7051bd66-44e8-4c41-a38e-952267b670ed,2026-12-20 13:15:01.046,page_view,browse,client,7dd984f3-9668-4da1-aeda-d7b447f2e6dd,/schedule,
 5cd4571e-acda-46ec-9fff-0b6c56ea02cc,2026-12-20 13:15:05.25,albums_discover_cta,interaction,client,88d8bd06-9a10-4908-af0c-3260fde058cf,/,
 efdd44b7-72e1-41b8-bc2a-35b24dff1544,2026-12-22 11:49:21.191,auth_session_lost,auth,client,40414475-7633-4310-a034-f5cce6b95cc9,/,"{""platform"": ""android"", ""standalone"": false}"
+3e7e94a6-0fe7-427e-a790-be9d119592c6,2026-12-23 22:18:59.819,albums_discover_cta,interaction,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,
+2c2d962c-49b2-4183-b707-d3b40219a9e9,2026-12-23 22:18:59.82,page_view,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,
+28c15282-1431-4b26-bcdf-176d2aa28412,2026-12-23 22:18:59.82,albums_discover_show,interaction,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,
+77c2019b-274b-40ff-bcea-372ca3be7ca9,2026-12-23 22:19:00.728,nav_click,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,"{""navTo"": ""https://www.dropbox.com/scl/fo/ik6h4ns21d5ku05xecrg4/AKcHoyI4D7G8IchCNlI5BNQ?rlkey=e7i8sakzd5akwptjuxdnt1wau&st=v32ykez6&dl=0""}"
+972b073d-ce06-4675-bbe5-8032bf78b2b8,2026-12-23 22:19:00.728,auth_session_lost,auth,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,"{""platform"": ""desktop"", ""standalone"": false}"
+1621fbcd-cbe6-4e32-a6a1-e0207dc6b9dc,2026-12-23 22:19:02.507,nav_click,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,"{""navTo"": ""https://photos.app.goo.gl/iyK2K7cpWG2dKGTk8""}"
+f10f8799-0110-4134-9ecc-a3cedb5f1443,2026-12-23 22:19:29.823,nav_click,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/stats,"{""navTo"": ""/teams""}"
+5e5a4c70-e423-4491-b1a1-275fa0833514,2026-12-23 22:19:29.823,page_view,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,
+cc3fc90d-fd51-4920-8f77-4684597525e8,2026-12-23 22:20:53.909,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 3, ""division"": ""boys"", ""expanded"": true}"
+c06eede4-5868-4120-aca1-0ef599e27894,2026-12-23 22:21:28.712,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 2, ""division"": ""boys"", ""expanded"": true}"
+52d4535e-221a-4e7c-949b-81a29464439c,2026-12-23 22:22:51.407,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 8, ""division"": ""boys"", ""expanded"": true}"
+ee623771-78c7-4a93-b0ca-08a5acd36f1a,2026-12-23 22:23:05.492,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 2, ""division"": ""boys"", ""expanded"": true}"
+89c917e2-4e45-4813-be20-ab49d91982fb,2026-12-23 22:23:17.548,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 1, ""division"": ""boys"", ""expanded"": true}"
+faf632ec-8c08-40bd-a73a-412780aa6a61,2026-12-23 22:23:24.916,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 4, ""division"": ""boys"", ""expanded"": true}"
+a0a2124e-f091-4f63-a9d1-7ea19e9eec8a,2026-12-23 22:23:36.485,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 5, ""division"": ""boys"", ""expanded"": true}"
+72ed0286-fad0-42b6-b1a2-952d2233ec33,2026-12-23 22:23:55.136,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 4, ""division"": ""boys"", ""expanded"": true}"
+a28ef5a5-160a-4adf-a46b-421c44332397,2026-12-23 22:23:58.472,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 2, ""division"": ""boys"", ""expanded"": true}"
+a86041ef-99fa-41ec-9adf-8781976f2212,2026-12-23 22:24:02.169,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 1, ""division"": ""boys"", ""expanded"": true}"
+7a90200a-1e77-4d5d-9146-3c184d15ae12,2026-12-23 22:24:04.544,team_expand,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""teamId"": 6, ""division"": ""boys"", ""expanded"": true}"
+489f86c1-9040-42ce-bcf5-036ed32875db,2026-12-23 22:28:20.283,nav_click,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/teams,"{""navTo"": ""/mvps""}"
+2e83e1be-6bbf-4b9f-9940-49825598814a,2026-12-23 22:28:20.284,page_view,browse,client,a028b21e-8c24-4eee-8d9a-d192843975fb,/mvps,
